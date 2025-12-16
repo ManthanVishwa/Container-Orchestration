@@ -1,0 +1,39 @@
+{
+  "name": "container-orchestration-dashboard",
+  "version": "1.0.0",
+  "description": "Full-stack container orchestration dashboard for Docker management",
+  "type": "module",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd client && npm install",
+    "test": "cd client && npm test"
+  },
+  "keywords": [
+    "docker",
+    "container",
+    "orchestration",
+    "dashboard"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "dockerode": "^4.0.2",
+    "ws": "^8.18.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9",
+    "concurrently": "^9.1.2"
+  }
+}
